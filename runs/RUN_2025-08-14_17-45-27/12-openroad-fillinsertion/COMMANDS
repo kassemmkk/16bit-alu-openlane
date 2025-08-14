@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /workspace/runs/RUN_2025-08-14_17-45-27/12-openroad-fillinsertion/or_metrics_out.json /nix/store/zs0jjs1cnaljzhp3rwp8bw7z27hk44md-python3-3.11.9-env/lib/python3.11/site-packages/librelane/scripts/openroad/fill.tcl

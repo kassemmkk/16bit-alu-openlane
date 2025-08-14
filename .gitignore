@@ -1,0 +1,28 @@
+# Temporary files
+*.tmp
+*.temp
+*.pnm
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Browser screenshots
+.browser_screenshots/
+
+# Temporary scripts
+export_*.py
+export_*.rb
+export_*.tcl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*_backup.*

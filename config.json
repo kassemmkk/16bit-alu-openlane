@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "version": 2,
+    "flow": [
+      "Yosys.Synthesis",
+      "OpenROAD.CheckSDCFiles",
+      "OpenROAD.Floorplan",
+      "OpenROAD.TapEndcapInsertion",
+      "OpenROAD.GeneratePDN",
+      "OpenROAD.IOPlacement",
+      "OpenROAD.GlobalPlacement",
+      "OpenROAD.RepairDesign",
+      "OpenROAD.DetailedPlacement",
+      "OpenROAD.GlobalRouting",
+      "OpenROAD.DetailedRouting",
+      "OpenROAD.FillInsertion",
+      "Magic.StreamOut",
+      "Magic.DRC",
+      "Checker.MagicDRC",
+      "Magic.SpiceExtraction",
+      "Netgen.LVS",
+      "Checker.LVS"
+    ]
+  },
+  "DESIGN_NAME": "alu_16bit",
+  "VERILOG_FILES": "dir::alu_16bit.v",
+  "CLOCK_PORT": null,
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [0, 0, 200, 200],
+  "FP_CORE_UTIL": 30,
+  "PL_TARGET_DENSITY": 0.6,
+  "FP_PDN_AUTO_ADJUST": false,
+  "FP_PDN_VPITCH": 50,
+  "FP_PDN_HPITCH": 50,
+  "FP_PDN_VOFFSET": 10,
+  "FP_PDN_HOFFSET": 10,
+  "GRT_OVERFLOW_ITERS": 100,
+  "PL_WIRE_LENGTH_COEF": 0.1,
+  "DESIGN_REPAIR_BUFFER_INPUT_PORTS": true,
+  "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": true
+}

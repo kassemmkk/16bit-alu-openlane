@@ -1,0 +1,4 @@
+
+15. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\alu_16bit.\alu_result' from process `\alu_16bit.$proc$/workspace/alu_16bit.v:22$1'.
+No latch inferred for signal `\alu_16bit.\overflow_flag' from process `\alu_16bit.$proc$/workspace/alu_16bit.v:22$1'.
